@@ -1808,12 +1808,9 @@
     },
     {
       "name": "Kamikaze",
+      "category": "Cocktail",
       "selling_price": 180000,
       "items": [
-        {
-          "ingredient_id": "1791975851316",
-          "amount": 45
-        },
         {
           "ingredient_id": "59",
           "amount": 25
@@ -1825,6 +1822,10 @@
         {
           "ingredient_id": "58",
           "amount": 10
+        },
+        {
+          "ingredient_id": "1791975572867",
+          "amount": 50
         }
       ],
       "id": "1791984881065"
