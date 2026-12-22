@@ -1812,20 +1812,20 @@
       "selling_price": 180000,
       "items": [
         {
-          "ingredient_id": "59",
-          "amount": 25
+          "ingredient_id": "1791975572867",
+          "amount": 50
         },
         {
           "ingredient_id": "2",
+          "amount": 15
+        },
+        {
+          "ingredient_id": "59",
           "amount": 20
         },
         {
           "ingredient_id": "58",
           "amount": 10
-        },
-        {
-          "ingredient_id": "1791975572867",
-          "amount": 50
         }
       ],
       "id": "1791984881065"
