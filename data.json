@@ -852,7 +852,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.3,
+      "stock": 1.3,
       "par": 0.3,
       "price": 280000,
       "expiry": "",
@@ -1039,9 +1039,9 @@
       "category": "Spirit - Vodka",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.3,
+      "stock": 1.3,
       "par": 0.1,
-      "price": 280000,
+      "price": 260000,
       "expiry": "",
       "id": "1791975572867"
     },
@@ -1281,9 +1281,9 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0,
+      "stock": 1,
       "par": 0.1,
-      "price": 1100000,
+      "price": 1050000,
       "expiry": "",
       "id": "1791976877655"
     },
@@ -2017,6 +2017,28 @@
     }
   ],
   "orders": [
+    {
+      "supplier": "A Tuyến",
+      "items": [
+        {
+          "ingredient_id": "1791976877655",
+          "quantity": 1,
+          "unit_price": 1050000
+        },
+        {
+          "ingredient_id": "1791974153811",
+          "quantity": 1,
+          "unit_price": 280000
+        },
+        {
+          "ingredient_id": "1791975572867",
+          "quantity": 1,
+          "unit_price": 260000
+        }
+      ],
+      "id": "1798039714064",
+      "date": "23/12/2026 22:28"
+    },
     {
       "supplier": "A Tuyến",
       "items": [
