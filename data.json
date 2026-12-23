@@ -556,9 +556,9 @@
       "category": "Mixers & Soda",
       "unit_volume": 320,
       "volume_unit": "ml",
-      "stock": 6,
+      "stock": 0,
       "par": 5,
-      "price": 6250,
+      "price": 6000,
       "expiry": ""
     },
     {
