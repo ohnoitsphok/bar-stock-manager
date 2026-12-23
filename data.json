@@ -39,9 +39,9 @@
       "category": "Vermouth & Aperitifs",
       "unit_volume": 1000,
       "volume_unit": "ml",
-      "stock": 0.6,
+      "stock": 1.6,
       "par": 0.3,
-      "price": 580000,
+      "price": 430000,
       "expiry": ""
     },
     {
@@ -182,7 +182,7 @@
       "category": "Vermouth & Aperitifs",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.7,
+      "stock": 1.7,
       "par": 0.1,
       "price": 600000,
       "expiry": ""
@@ -2017,6 +2017,23 @@
     }
   ],
   "orders": [
+    {
+      "supplier": "A Tuyến",
+      "items": [
+        {
+          "ingredient_id": "17",
+          "quantity": 1,
+          "unit_price": 600000
+        },
+        {
+          "ingredient_id": "4",
+          "quantity": 1,
+          "unit_price": 430000
+        }
+      ],
+      "id": "1798039647884",
+      "date": "23/12/2026 22:27"
+    },
     {
       "supplier": "A Tuyến",
       "items": [
