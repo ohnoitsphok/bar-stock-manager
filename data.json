@@ -17,7 +17,7 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.7,
       "par": 0.1,
       "price": 560000,
       "expiry": ""
@@ -39,7 +39,7 @@
       "category": "Vermouth & Aperitifs",
       "unit_volume": 1000,
       "volume_unit": "ml",
-      "stock": 1.6,
+      "stock": 0.3,
       "par": 0.3,
       "price": 430000,
       "expiry": ""
@@ -83,7 +83,7 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 1000,
       "volume_unit": "ml",
-      "stock": 0.6,
+      "stock": 0.3,
       "par": 0.1,
       "price": 360000,
       "expiry": ""
@@ -127,7 +127,7 @@
       "category": "Bitters & Tinctures",
       "unit_volume": 200,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.7,
       "par": 0.1,
       "price": 420000,
       "expiry": ""
@@ -138,7 +138,7 @@
       "category": "Bitters & Tinctures",
       "unit_volume": 200,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.7,
       "par": 0.1,
       "price": 359040,
       "expiry": ""
@@ -149,7 +149,7 @@
       "category": "Bitters & Tinctures",
       "unit_volume": 150,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.7,
       "par": 0.1,
       "price": 690000,
       "expiry": ""
@@ -182,7 +182,7 @@
       "category": "Vermouth & Aperitifs",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1.7,
+      "stock": 0.8,
       "par": 0.1,
       "price": 600000,
       "expiry": ""
@@ -457,7 +457,7 @@
       "category": "House Syrups & Cordials",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.7,
+      "stock": 0.6,
       "par": 0.1,
       "price": 230000,
       "expiry": ""
@@ -468,7 +468,7 @@
       "category": "House Syrups & Cordials",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.9,
+      "stock": 0.8,
       "par": 0.1,
       "price": 230000,
       "expiry": ""
@@ -633,7 +633,7 @@
       "category": "House Syrups & Cordials",
       "unit_volume": 1200,
       "volume_unit": "ml",
-      "stock": 1.5,
+      "stock": 1,
       "par": 0.1,
       "price": 18000,
       "expiry": ""
@@ -666,7 +666,7 @@
       "category": "Dairy & Cream",
       "unit_volume": 1000,
       "volume_unit": "ml",
-      "stock": 0,
+      "stock": 2,
       "par": 0.1,
       "price": 31500,
       "expiry": ""
@@ -677,7 +677,7 @@
       "category": "Dairy & Cream",
       "unit_volume": 450,
       "volume_unit": "ml",
-      "stock": 0.5,
+      "stock": 3,
       "par": 0.1,
       "price": 32000,
       "expiry": ""
@@ -698,7 +698,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.5,
       "par": 0.1,
       "price": 630000,
       "expiry": "",
@@ -709,7 +709,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.8,
       "par": 0.1,
       "price": 320000,
       "expiry": "",
@@ -720,7 +720,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.6,
       "par": 0.1,
       "price": 600000,
       "expiry": "",
@@ -742,7 +742,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.6,
+      "stock": 0,
       "par": 0.1,
       "price": 450000,
       "expiry": "",
@@ -764,7 +764,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.4,
+      "stock": 0.3,
       "par": 0.1,
       "price": 694000,
       "expiry": "",
@@ -786,7 +786,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.6,
+      "stock": 0.4,
       "par": 0.1,
       "price": 1150000,
       "expiry": "",
@@ -797,7 +797,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.7,
+      "stock": 0.6,
       "par": 0.1,
       "price": 876000,
       "expiry": "",
@@ -819,7 +819,7 @@
       "category": "Spirit - Whisky",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.8,
       "par": 0.1,
       "price": 620000,
       "expiry": "",
@@ -852,7 +852,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1.3,
+      "stock": 0.3,
       "par": 0.3,
       "price": 280000,
       "expiry": "",
@@ -918,7 +918,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.5,
+      "stock": 0,
       "par": 0.1,
       "price": 360000,
       "expiry": "",
@@ -929,7 +929,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.3,
+      "stock": 0.2,
       "par": 0.1,
       "price": 828000,
       "expiry": "",
@@ -962,7 +962,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.8,
+      "stock": 0.7,
       "par": 0.1,
       "price": 970000,
       "expiry": "",
@@ -1017,7 +1017,7 @@
       "category": "Spirit - Gin",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.8,
+      "stock": 0.7,
       "par": 0.1,
       "price": 600000,
       "expiry": "",
@@ -1028,7 +1028,7 @@
       "category": "Spirit - Vodka",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.9,
+      "stock": 0.8,
       "par": 0.1,
       "price": 650000,
       "expiry": "",
@@ -1039,7 +1039,7 @@
       "category": "Spirit - Vodka",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1.3,
+      "stock": 0.8,
       "par": 0.1,
       "price": 260000,
       "expiry": "",
@@ -1083,7 +1083,7 @@
       "category": "Spirit - Vodka",
       "unit_volume": 1000,
       "volume_unit": "ml",
-      "stock": 0.5,
+      "stock": 0.4,
       "par": 0.1,
       "price": 420000,
       "expiry": "",
@@ -1105,7 +1105,7 @@
       "category": "Spirit - Tequila / Mezcal",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.8,
       "par": 0.3,
       "price": 560000,
       "expiry": "",
@@ -1116,7 +1116,7 @@
       "category": "Spirit - Tequila / Mezcal",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.5,
+      "stock": 0.2,
       "par": 0.1,
       "price": 348000,
       "expiry": "",
@@ -1160,7 +1160,7 @@
       "category": "Spirit - Rum",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.7,
       "par": 0.1,
       "price": 360000,
       "expiry": "",
@@ -1171,7 +1171,7 @@
       "category": "Spirit - Rum",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1.8,
+      "stock": 1.7,
       "par": 0.1,
       "price": 450000,
       "expiry": "",
@@ -1182,7 +1182,7 @@
       "category": "Spirit - Rum",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.4,
+      "stock": 0.3,
       "par": 0.3,
       "price": 370000,
       "expiry": "",
@@ -1193,7 +1193,7 @@
       "category": "Spirit - Rum",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.5,
       "par": 0.3,
       "price": 370000,
       "expiry": "",
@@ -1204,7 +1204,7 @@
       "category": "Spirit - Rum",
       "unit_volume": 750,
       "volume_unit": "ml",
-      "stock": 0.6,
+      "stock": 0.5,
       "par": 0.1,
       "price": 360000,
       "expiry": "",
@@ -1281,7 +1281,7 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 1,
+      "stock": 0.9,
       "par": 0.1,
       "price": 1050000,
       "expiry": "",
@@ -1314,7 +1314,7 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.7,
+      "stock": 0.3,
       "par": 0.2,
       "price": 410000,
       "expiry": "",
@@ -1490,7 +1490,7 @@
       "category": "Liqueurs & Modifiers",
       "unit_volume": 700,
       "volume_unit": "ml",
-      "stock": 0.8,
+      "stock": 0.7,
       "par": 0.1,
       "price": 440000,
       "expiry": "",
@@ -2161,6 +2161,1015 @@
     }
   ],
   "audits": [
+    {
+      "id": "1798040626719",
+      "date": "23/12/2026 22:43",
+      "month": "2026-12",
+      "notes": "Periodical Physical Stock Count",
+      "items": [
+        {
+          "ingredient_id": "1",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 694000
+        },
+        {
+          "ingredient_id": "2",
+          "system_stock": 1,
+          "physical_stock": 0.7,
+          "variance": -0.3,
+          "unit_price": 560000
+        },
+        {
+          "ingredient_id": "3",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 336000
+        },
+        {
+          "ingredient_id": "4",
+          "system_stock": 1.6,
+          "physical_stock": 0.3,
+          "variance": -1.3,
+          "unit_price": 430000
+        },
+        {
+          "ingredient_id": "5",
+          "system_stock": 0.2,
+          "physical_stock": 0.2,
+          "variance": 0,
+          "unit_price": 735000
+        },
+        {
+          "ingredient_id": "6",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 660000
+        },
+        {
+          "ingredient_id": "7",
+          "system_stock": 0.3,
+          "physical_stock": 0.3,
+          "variance": 0,
+          "unit_price": 807000
+        },
+        {
+          "ingredient_id": "8",
+          "system_stock": 0.6,
+          "physical_stock": 0.3,
+          "variance": -0.3,
+          "unit_price": 360000
+        },
+        {
+          "ingredient_id": "9",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 342000
+        },
+        {
+          "ingredient_id": "10",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 660000
+        },
+        {
+          "ingredient_id": "11",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 650000
+        },
+        {
+          "ingredient_id": "12",
+          "system_stock": 1,
+          "physical_stock": 0.7,
+          "variance": -0.3,
+          "unit_price": 420000
+        },
+        {
+          "ingredient_id": "13",
+          "system_stock": 1,
+          "physical_stock": 0.7,
+          "variance": -0.3,
+          "unit_price": 359040
+        },
+        {
+          "ingredient_id": "14",
+          "system_stock": 1,
+          "physical_stock": 0.7,
+          "variance": -0.3,
+          "unit_price": 690000
+        },
+        {
+          "ingredient_id": "15",
+          "system_stock": 0.2,
+          "physical_stock": 0.2,
+          "variance": 0,
+          "unit_price": 560000
+        },
+        {
+          "ingredient_id": "16",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 546000
+        },
+        {
+          "ingredient_id": "17",
+          "system_stock": 1.7,
+          "physical_stock": 0.8,
+          "variance": -0.9,
+          "unit_price": 600000
+        },
+        {
+          "ingredient_id": "18",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 384000
+        },
+        {
+          "ingredient_id": "19",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 384000
+        },
+        {
+          "ingredient_id": "20",
+          "system_stock": 2,
+          "physical_stock": 2,
+          "variance": 0,
+          "unit_price": 350000
+        },
+        {
+          "ingredient_id": "21",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 441000
+        },
+        {
+          "ingredient_id": "22",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 356000
+        },
+        {
+          "ingredient_id": "23",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 441000
+        },
+        {
+          "ingredient_id": "24",
+          "system_stock": 0.5,
+          "physical_stock": 0.5,
+          "variance": 0,
+          "unit_price": 441000
+        },
+        {
+          "ingredient_id": "25",
+          "system_stock": 1.8,
+          "physical_stock": 1.8,
+          "variance": 0,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "26",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "27",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "28",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "29",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "30",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 640000
+        },
+        {
+          "ingredient_id": "31",
+          "system_stock": 0.5,
+          "physical_stock": 0.5,
+          "variance": 0,
+          "unit_price": 640000
+        },
+        {
+          "ingredient_id": "32",
+          "system_stock": 0.6,
+          "physical_stock": 0.6,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "33",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "34",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "35",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "36",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "37",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 250000
+        },
+        {
+          "ingredient_id": "38",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 375000
+        },
+        {
+          "ingredient_id": "39",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 198000
+        },
+        {
+          "ingredient_id": "40",
+          "system_stock": 0.6,
+          "physical_stock": 0.6,
+          "variance": 0,
+          "unit_price": 198000
+        },
+        {
+          "ingredient_id": "41",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "42",
+          "system_stock": 0.7,
+          "physical_stock": 0.6,
+          "variance": -0.1,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "43",
+          "system_stock": 0.9,
+          "physical_stock": 0.8,
+          "variance": -0.1,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "44",
+          "system_stock": 0.1,
+          "physical_stock": 0.1,
+          "variance": 0,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "45",
+          "system_stock": 0.6,
+          "physical_stock": 0.6,
+          "variance": 0,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "46",
+          "system_stock": 0.6,
+          "physical_stock": 0.6,
+          "variance": 0,
+          "unit_price": 230000
+        },
+        {
+          "ingredient_id": "47",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 580000
+        },
+        {
+          "ingredient_id": "48",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 500000
+        },
+        {
+          "ingredient_id": "49",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 8000
+        },
+        {
+          "ingredient_id": "50",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 8000
+        },
+        {
+          "ingredient_id": "51",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 6000
+        },
+        {
+          "ingredient_id": "52",
+          "system_stock": 3,
+          "physical_stock": 3,
+          "variance": 0,
+          "unit_price": 7083
+        },
+        {
+          "ingredient_id": "53",
+          "system_stock": 19,
+          "physical_stock": 19,
+          "variance": 0,
+          "unit_price": 9000
+        },
+        {
+          "ingredient_id": "54",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 142000
+        },
+        {
+          "ingredient_id": "55",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 122000
+        },
+        {
+          "ingredient_id": "56",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 115000
+        },
+        {
+          "ingredient_id": "57",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 18000
+        },
+        {
+          "ingredient_id": "58",
+          "system_stock": 1.5,
+          "physical_stock": 1,
+          "variance": -0.5,
+          "unit_price": 18000
+        },
+        {
+          "ingredient_id": "59",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 40000
+        },
+        {
+          "ingredient_id": "60",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 3000
+        },
+        {
+          "ingredient_id": "61",
+          "system_stock": 0,
+          "physical_stock": 2,
+          "variance": 2,
+          "unit_price": 31500
+        },
+        {
+          "ingredient_id": "62",
+          "system_stock": 0.5,
+          "physical_stock": 3,
+          "variance": 2.5,
+          "unit_price": 32000
+        },
+        {
+          "ingredient_id": "1791970435328",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 720000
+        },
+        {
+          "ingredient_id": "1791973593005",
+          "system_stock": 1,
+          "physical_stock": 0.5,
+          "variance": -0.5,
+          "unit_price": 630000
+        },
+        {
+          "ingredient_id": "1791973662310",
+          "system_stock": 1,
+          "physical_stock": 0.8,
+          "variance": -0.2,
+          "unit_price": 320000
+        },
+        {
+          "ingredient_id": "1791973749972",
+          "system_stock": 1,
+          "physical_stock": 0.6,
+          "variance": -0.4,
+          "unit_price": 600000
+        },
+        {
+          "ingredient_id": "1791973774052",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 1164000
+        },
+        {
+          "ingredient_id": "1791973822110",
+          "system_stock": 0.6,
+          "physical_stock": 0,
+          "variance": -0.6,
+          "unit_price": 450000
+        },
+        {
+          "ingredient_id": "1791973865576",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 882000
+        },
+        {
+          "ingredient_id": "1791973898797",
+          "system_stock": 0.4,
+          "physical_stock": 0.3,
+          "variance": -0.1,
+          "unit_price": 694000
+        },
+        {
+          "ingredient_id": "1791973945273",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 970000
+        },
+        {
+          "ingredient_id": "1791973962467",
+          "system_stock": 0.6,
+          "physical_stock": 0.4,
+          "variance": -0.2,
+          "unit_price": 1150000
+        },
+        {
+          "ingredient_id": "1791973992136",
+          "system_stock": 0.7,
+          "physical_stock": 0.6,
+          "variance": -0.1,
+          "unit_price": 876000
+        },
+        {
+          "ingredient_id": "1791974052624",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 340000
+        },
+        {
+          "ingredient_id": "1791974075843",
+          "system_stock": 1,
+          "physical_stock": 0.8,
+          "variance": -0.2,
+          "unit_price": 620000
+        },
+        {
+          "ingredient_id": "1791974094250",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 960000
+        },
+        {
+          "ingredient_id": "1791974105438",
+          "system_stock": 0.3,
+          "physical_stock": 0.3,
+          "variance": 0,
+          "unit_price": 900000
+        },
+        {
+          "ingredient_id": "1791974153811",
+          "system_stock": 1.3,
+          "physical_stock": 0.3,
+          "variance": -1,
+          "unit_price": 280000
+        },
+        {
+          "ingredient_id": "1791975224724",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 1408000
+        },
+        {
+          "ingredient_id": "1791975253180",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 518000
+        },
+        {
+          "ingredient_id": "1791975271476",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 510000
+        },
+        {
+          "ingredient_id": "1791975289483",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 650000
+        },
+        {
+          "ingredient_id": "1791975353176",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 480000
+        },
+        {
+          "ingredient_id": "1791975380531",
+          "system_stock": 0.5,
+          "physical_stock": 0,
+          "variance": -0.5,
+          "unit_price": 360000
+        },
+        {
+          "ingredient_id": "1791975398632",
+          "system_stock": 0.3,
+          "physical_stock": 0.2,
+          "variance": -0.1,
+          "unit_price": 828000
+        },
+        {
+          "ingredient_id": "1791975415595",
+          "system_stock": 0.5,
+          "physical_stock": 0.5,
+          "variance": 0,
+          "unit_price": 862000
+        },
+        {
+          "ingredient_id": "1791975448388",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 1091000
+        },
+        {
+          "ingredient_id": "1791975461846",
+          "system_stock": 0.8,
+          "physical_stock": 0.7,
+          "variance": -0.1,
+          "unit_price": 970000
+        },
+        {
+          "ingredient_id": "1791975477157",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 850000
+        },
+        {
+          "ingredient_id": "1791975488726",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 754000
+        },
+        {
+          "ingredient_id": "1791975497317",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 773000
+        },
+        {
+          "ingredient_id": "1791975514676",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1370000
+        },
+        {
+          "ingredient_id": "1791975533630",
+          "system_stock": 0.8,
+          "physical_stock": 0.7,
+          "variance": -0.1,
+          "unit_price": 600000
+        },
+        {
+          "ingredient_id": "1791975556173",
+          "system_stock": 0.9,
+          "physical_stock": 0.8,
+          "variance": -0.1,
+          "unit_price": 650000
+        },
+        {
+          "ingredient_id": "1791975572867",
+          "system_stock": 1.3,
+          "physical_stock": 0.8,
+          "variance": -0.5,
+          "unit_price": 260000
+        },
+        {
+          "ingredient_id": "1791975589593",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 959000
+        },
+        {
+          "ingredient_id": "1791975609375",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 644000
+        },
+        {
+          "ingredient_id": "1791975658656",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 499000
+        },
+        {
+          "ingredient_id": "1791975671720",
+          "system_stock": 0.5,
+          "physical_stock": 0.4,
+          "variance": -0.1,
+          "unit_price": 420000
+        },
+        {
+          "ingredient_id": "1791975682819",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 520000
+        },
+        {
+          "ingredient_id": "1791975709637",
+          "system_stock": 1,
+          "physical_stock": 0.8,
+          "variance": -0.2,
+          "unit_price": 560000
+        },
+        {
+          "ingredient_id": "1791975726381",
+          "system_stock": 0.5,
+          "physical_stock": 0.2,
+          "variance": -0.3,
+          "unit_price": 348000
+        },
+        {
+          "ingredient_id": "1791975749475",
+          "system_stock": 0.7,
+          "physical_stock": 0.7,
+          "variance": 0,
+          "unit_price": 1371000
+        },
+        {
+          "ingredient_id": "1791975776783",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 621000
+        },
+        {
+          "ingredient_id": "1791975795316",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 979000
+        },
+        {
+          "ingredient_id": "1791975815776",
+          "system_stock": 1,
+          "physical_stock": 0.7,
+          "variance": -0.3,
+          "unit_price": 360000
+        },
+        {
+          "ingredient_id": "1791975833731",
+          "system_stock": 1.8,
+          "physical_stock": 1.7,
+          "variance": -0.1,
+          "unit_price": 450000
+        },
+        {
+          "ingredient_id": "1791975851316",
+          "system_stock": 0.4,
+          "physical_stock": 0.3,
+          "variance": -0.1,
+          "unit_price": 370000
+        },
+        {
+          "ingredient_id": "1791975882035",
+          "system_stock": 1,
+          "physical_stock": 0.5,
+          "variance": -0.5,
+          "unit_price": 370000
+        },
+        {
+          "ingredient_id": "1791975905446",
+          "system_stock": 0.6,
+          "physical_stock": 0.5,
+          "variance": -0.1,
+          "unit_price": 360000
+        },
+        {
+          "ingredient_id": "1791975927004",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 351000
+        },
+        {
+          "ingredient_id": "1791975940595",
+          "system_stock": 0.2,
+          "physical_stock": 0.2,
+          "variance": 0,
+          "unit_price": 505000
+        },
+        {
+          "ingredient_id": "1791975952856",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 743000
+        },
+        {
+          "ingredient_id": "1791975971493",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 783000
+        },
+        {
+          "ingredient_id": "1791975989147",
+          "system_stock": 1.7,
+          "physical_stock": 1.7,
+          "variance": 0,
+          "unit_price": 390000
+        },
+        {
+          "ingredient_id": "1791976024807",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 760000
+        },
+        {
+          "ingredient_id": "1791976877655",
+          "system_stock": 1,
+          "physical_stock": 0.9,
+          "variance": -0.1,
+          "unit_price": 1050000
+        },
+        {
+          "ingredient_id": "1791976961754",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 510000
+        },
+        {
+          "ingredient_id": "1791976975600",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 510000
+        },
+        {
+          "ingredient_id": "1791991304225",
+          "system_stock": 0.7,
+          "physical_stock": 0.3,
+          "variance": -0.4,
+          "unit_price": 410000
+        },
+        {
+          "ingredient_id": "1791991519194",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 620000
+        },
+        {
+          "ingredient_id": "1791992227406",
+          "system_stock": 0.4,
+          "physical_stock": 0.4,
+          "variance": 0,
+          "unit_price": 120000
+        },
+        {
+          "ingredient_id": "1791992262074",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 140000
+        },
+        {
+          "ingredient_id": "1791992302122",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 140000
+        },
+        {
+          "ingredient_id": "1791992384387",
+          "system_stock": 0.3,
+          "physical_stock": 0.3,
+          "variance": 0,
+          "unit_price": 0
+        },
+        {
+          "ingredient_id": "1791992407154",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 0
+        },
+        {
+          "ingredient_id": "1792011545710",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 800000
+        },
+        {
+          "ingredient_id": "1792011579836",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 5220000
+        },
+        {
+          "ingredient_id": "1792011616878",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 893000
+        },
+        {
+          "ingredient_id": "1792011661053",
+          "system_stock": 0,
+          "physical_stock": 0,
+          "variance": 0,
+          "unit_price": 1150000
+        },
+        {
+          "ingredient_id": "1792011728197",
+          "system_stock": 2,
+          "physical_stock": 2,
+          "variance": 0,
+          "unit_price": 600000
+        },
+        {
+          "ingredient_id": "1792011741922",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 320000
+        },
+        {
+          "ingredient_id": "1792011760106",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 3500000
+        },
+        {
+          "ingredient_id": "1792011784013",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1950000
+        },
+        {
+          "ingredient_id": "1792011797570",
+          "system_stock": 0.8,
+          "physical_stock": 0.8,
+          "variance": 0,
+          "unit_price": 1300000
+        },
+        {
+          "ingredient_id": "1793596832434",
+          "system_stock": 0.8,
+          "physical_stock": 0.7,
+          "variance": -0.1,
+          "unit_price": 440000
+        },
+        {
+          "ingredient_id": "1793776908116",
+          "system_stock": 0.3,
+          "physical_stock": 0.3,
+          "variance": 0,
+          "unit_price": 2350000
+        },
+        {
+          "ingredient_id": "1794844808889",
+          "system_stock": 0.9,
+          "physical_stock": 0.9,
+          "variance": 0,
+          "unit_price": 1500000
+        },
+        {
+          "ingredient_id": "1794844862390",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 2850000
+        },
+        {
+          "ingredient_id": "1794844939472",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1550000
+        },
+        {
+          "ingredient_id": "1794845004989",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1800000
+        },
+        {
+          "ingredient_id": "1794845135635",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1620000
+        },
+        {
+          "ingredient_id": "1794845215737",
+          "system_stock": 1,
+          "physical_stock": 1,
+          "variance": 0,
+          "unit_price": 1400000
+        }
+      ]
+    },
     {
       "id": "1794844255595",
       "date": "16/11/2026 22:50",
